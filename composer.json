@@ -2,7 +2,20 @@
     "name": "nadimattari/mips",
     "description": "MIPS e-commerce integration",
     "type": "library",
+    "keywords": [
+        "mips",
+        "payment",
+        "gateway",
+        "ecommerce",
+        "mauritius",
+        "imn"
+    ],
+    "homepage": "https://github.com/nadimattari/mips",
     "license": "GPL-3.0-or-later",
+    "support": {
+        "issues": "https://github.com/nadimattari/mips/issues",
+        "source": "https://github.com/nadimattari/mips"
+    },
     "require": {
         "php": ">=7.4",
         "ext-curl": "*",
