@@ -1,8 +1,10 @@
 # MIPS
 
-MIPS e-commerce integration. See [https://www.mips.mu/orchestration](https://www.mips.mu/orchestration)
+MIPS e-commerce integration. See [https://my.mips.mu/](https://my.mips.mu/).
 
 ## Installation
+
+Install via Composer from [Packagist](https://packagist.org/packages/nadimattari/mips):
 
 ```shell
 composer require nadimattari/mips
