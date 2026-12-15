@@ -26,3 +26,5 @@ crashlytics-build.properties
 fabric.properties
 
 /vendor/
+/composer.lock
+/.phpunit.result.cache

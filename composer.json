@@ -2,13 +2,23 @@
     "name": "nadimattari/mips",
     "description": "MIPS e-commerce integration",
     "type": "library",
-    "license": "GPL-3.0+",
+    "license": "GPL-3.0-or-later",
     "require": {
-        "ext-curl": "*"
+        "php": ">=7.4",
+        "ext-curl": "*",
+        "ext-json": "*"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^9.6 || ^10.5 || ^11.0"
     },
     "autoload": {
         "psr-4": {
             "nadimattari\\mips\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "nadimattari\\mips\\Tests\\": "tests/"
         }
     },
     "authors": [
@@ -17,10 +27,7 @@
             "email": "nadim.attari@gmail.com"
         }
     ],
-    "minimum-stability": "dev",
-    "config": {
-        "platform": {
-            "php": "7.4"
-        }
+    "scripts": {
+        "test": "phpunit"
     }
 }
