@@ -27,4 +27,7 @@ fabric.properties
 
 /vendor/
 /composer.lock
+/pico.lock
 /.phpunit.result.cache
+
+.vscode/

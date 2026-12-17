@@ -1,0 +1,7 @@
+# Pico settings. Composer settings go in pico.yaml or composer.json.
+
+# Also write composer.lock, so Composer and other tools can read it.
+composer-lock: true
+
+# Projects that share the store and run together. Globs relative to this file.
+# workspace: []
